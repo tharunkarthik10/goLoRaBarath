@@ -1,0 +1,90 @@
+.nearby-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-row {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.node-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.node-card {
+  display: flex;
+  padding: 16px;
+  gap: 16px;
+  transition: transform 0.2s;
+}
+
+.node-card:active {
+  transform: scale(0.98);
+}
+
+.node-avatar {
+  min-width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: #c2410c;
+}
+
+.node-info {
+  flex: 1;
+}
+
+.node-name {
+  font-size: 16px;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.node-status-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.status-text {
+  font-size: 12px;
+}
+
+.node-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.node-stats {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.node-mesh-path {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

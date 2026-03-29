@@ -1,0 +1,129 @@
+.sos-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.sos-header {
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.sos-icon-container {
+  background-color: var(--danger-bg);
+  padding: 12px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sos-input-card {
+  padding: 0;
+  border: none;
+  background: var(--bg-color);
+  margin-bottom: 32px;
+}
+
+.sos-input-card textarea {
+  width: 100%;
+  border: none;
+  background-color: #f1f5f9;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 16px;
+  resize: none;
+  color: var(--text-main);
+}
+
+.sos-input-card textarea:focus {
+  outline: 2px solid var(--border);
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sos-btn {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  gap: 16px;
+  text-align: left;
+  border: 1px solid transparent;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.sos-btn:active {
+  transform: scale(0.98);
+}
+
+.broadcast-btn {
+  background-color: #fee2e2;
+  border-color: #fecaca;
+}
+
+.police-btn {
+  background-color: #ffedd5;
+  border-color: #fed7aa;
+}
+
+.fire-btn {
+  background-color: #fff7ed;
+  border-color: #ffedd5;
+}
+
+.btn-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emoji {
+  position: absolute;
+  right: -8px;
+  bottom: -4px;
+  font-size: 14px;
+}
+
+.btn-content h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: var(--text-main);
+}
+
+.btn-content p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.success-banner {
+  background-color: var(--success);
+  color: white;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  margin-bottom: 16px;
+  text-align: center;
+  font-weight: 600;
+  animation: fadeInOut 3s forwards;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(-10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+.sos-footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 32px;
+  padding: 0 16px;
+  line-height: 1.6;
+}
