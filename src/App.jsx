@@ -16,12 +16,12 @@ const Header = () => {
   return (
     <header className="app-header">
       <div className="flex-row">
-        <div className="app-icon flex-center">
-          <Wifi size={20} color="white" />
-        </div>
+        <img src="/alai-logo.png" alt="ALAI Logo" style={{ height: '36px', width: 'auto', objectFit: 'contain' }} />
         <div>
-          <h1 className="app-title">அலை</h1>
-          <p className="app-subtitle">Emergency Messenger</p>
+          <h1 className="app-title" style={{ color: '#e02424', letterSpacing: '1px', fontSize: '16px', margin: 0, lineHeight: 1.2 }}>ALAI</h1>
+          <p className="app-subtitle" style={{ fontSize: '8px', textTransform: 'uppercase', letterSpacing: '0.5px', lineHeight: 1.1, color: '#777', margin: 0 }}>
+            Your safety is<br/>now our<br/>responsibility
+          </p>
         </div>
       </div>
       
